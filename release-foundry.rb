@@ -5,21 +5,21 @@
 class ReleaseFoundry < Formula
   desc "GitHub PR-based release notes generator. Collects merged pull requests, filters by label, and renders structured release notes in multiple formats."
   homepage "https://github.com/bluefunda/release-foundry"
-  version "1.8.8"
+  version "1.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bluefunda/release-foundry/releases/download/v1.8.8/release-foundry_1.8.8_macOS_amd64.tar.gz"
-      sha256 "aff3986d37f442d1119d65365703d61b63963ee3efd7abdc8979c1d4a5b9ddcb"
+      url "https://github.com/bluefunda/release-foundry/releases/download/v1.9.0/release-foundry_1.9.0_macOS_amd64.tar.gz"
+      sha256 "e97137b0bc6a11a1e457f29f300fa7b410b8397de757f8f61908233e2bdc0726"
 
       define_method(:install) do
         bin.install "release-foundry"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bluefunda/release-foundry/releases/download/v1.8.8/release-foundry_1.8.8_macOS_arm64.tar.gz"
-      sha256 "682bfa475546e89bd101d93c4cf275f021648c5dff7a829f3c7351364120a371"
+      url "https://github.com/bluefunda/release-foundry/releases/download/v1.9.0/release-foundry_1.9.0_macOS_arm64.tar.gz"
+      sha256 "55179b2a45dd9712aa9e6c9bcbff47dd8f8c998d58ab6856245d735c939463d4"
 
       define_method(:install) do
         bin.install "release-foundry"
@@ -29,15 +29,15 @@ class ReleaseFoundry < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bluefunda/release-foundry/releases/download/v1.8.8/release-foundry_1.8.8_linux_amd64.tar.gz"
-      sha256 "efd1647ccfac5f2eb4102e0616d10cda05334df9746b06fbfb33d858d69f424e"
+      url "https://github.com/bluefunda/release-foundry/releases/download/v1.9.0/release-foundry_1.9.0_linux_amd64.tar.gz"
+      sha256 "35cac912b722adc88daef6eafa94a46e5d259c47b5bb1da7369bd4a4357aa109"
       define_method(:install) do
         bin.install "release-foundry"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bluefunda/release-foundry/releases/download/v1.8.8/release-foundry_1.8.8_linux_arm64.tar.gz"
-      sha256 "e95da054b755174e53e9e9f7f6238db7722e1dff00289cb37eceff4ebdf04016"
+      url "https://github.com/bluefunda/release-foundry/releases/download/v1.9.0/release-foundry_1.9.0_linux_arm64.tar.gz"
+      sha256 "32a9b96e8ab1624aad1703125a21e20e4be14d8e85d051ed316b0b9caeedd11d"
       define_method(:install) do
         bin.install "release-foundry"
       end
