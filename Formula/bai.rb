@@ -5,20 +5,20 @@
 class Bai < Formula
   desc "CLI for BlueFunda AI — context-aware AI agents for SAP operations"
   homepage "https://github.com/bluefunda/bluefunda-ai"
-  version "1.102.0"
+  version "1.102.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_darwin_amd64.zip"
-      sha256 "458ae104145e4ccb6684a1364fd5ff55a77d2b629bd309947f432d1c3fb384ca"
+      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.1/bai_1.102.1_darwin_amd64.zip"
+      sha256 "11ae9b41a4d73644972130bd7edc920562c64ed77fc5366bb4dcf760a52c1be5"
 
       define_method(:install) do
         bin.install "bai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_darwin_arm64.zip"
-      sha256 "fe8036c9ed42a187bd73d0b881b92984403d5d1934abca5ae2563a3ab5307993"
+      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.1/bai_1.102.1_darwin_arm64.zip"
+      sha256 "b1f26123c79a4f048b53fc9bd2f54ca8e734ed333f8e388cfb5b3c63f36b71a9"
 
       define_method(:install) do
         bin.install "bai"
@@ -28,15 +28,15 @@ class Bai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_linux_amd64.tar.gz"
-      sha256 "bdb74ccd3768a34bd2076707affdc27607755e38a7b760331093a62f45bbde88"
+      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.1/bai_1.102.1_linux_amd64.tar.gz"
+      sha256 "26c03e4d9ef6f29733176b0af8b2ac963332523ee84fab0c865b7f9352c969e4"
       define_method(:install) do
         bin.install "bai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.0/bai_1.102.0_linux_arm64.tar.gz"
-      sha256 "ce1827ca443fd7920a7a8255581d9ff01cbf5a93891f5a8d21e8a0b4f596322d"
+      url "https://github.com/bluefunda/bluefunda-ai/releases/download/v1.102.1/bai_1.102.1_linux_arm64.tar.gz"
+      sha256 "1c2f9488ba5b889d67f6ac8e3c8e3e251ce1621f3131ccee461a02b085b4f243"
       define_method(:install) do
         bin.install "bai"
       end
